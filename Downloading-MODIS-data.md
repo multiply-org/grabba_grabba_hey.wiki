@@ -1,5 +1,5 @@
 In order to download MODIS data, you can do that by importing `get_modis` from `modis_downloader.py`:
-
+```python
     import datetime
     username = "blah"
     password = "blah"
@@ -11,3 +11,4 @@ In order to download MODIS data, you can do that by importing `get_modis` from `
     get_modis_data(username, password, platform, product, tiles, 
                    output_dir, start_date,
                    end_date=None, n_threads=5)
+```
